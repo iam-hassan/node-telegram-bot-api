@@ -1,3 +1,8 @@
+<!-- imported-from-upstream -->
+**Originally created by [@yagop](https://github.com/yagop) in [yagop/node-telegram-bot-api](https://github.com/yagop/node-telegram-bot-api).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
+
+---
+
 <p align="center"><img src="doc/assets/hero-dark.svg" alt="node-telegram-bot-api: Fully TypeScript Telegram Bot API" width="640"></p>
 
 <div align=center>
